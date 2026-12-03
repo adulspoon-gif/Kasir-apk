@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg_navy">#050B18</color>
+    <color name="bg_card">#0C1833</color>
+    <color name="blue_primary">#3B82F6</color>
+    <color name="text_light">#E2E8F0</color>
+    <color name="text_muted">#94A3B8</color>
+</resources>
